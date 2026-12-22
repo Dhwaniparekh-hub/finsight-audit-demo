@@ -1,2 +1,16 @@
-# finsight-audit-demo
-Python demo of FinSight's AI expense audit engine. Evaluates sample receipts against JSON policy rules (OCR confidence thresholds, blurry dates, and INR spend caps) to auto-approve or flag expenses for human review.
+# FinSight — AI Expense & Policy Audit Demo
+
+A lightweight Python simulation of the **FinSight** expense auditing workflow designed in Figma. It loads configurable policy rules from `policy_config.json` and evaluates sample receipts to demonstrate how automated checks and human-in-the-loop flagging work together.
+
+## What It Does
+- **OCR Confidence Check:** Flags receipts scoring below `min_confidence` (default `85%`) or containing blurry dates when `flag_blur_dates` is enabled.
+- **Policy Cap Check:** Compares receipt amounts against INR category limits (`local_travel`, `team_meals`, `hotel_tier1`).
+- **Clear Triage Output:** Classifies each receipt as `Auto-Approved`, `Flagged`, or `Cap Exceeded` with a reason.
+
+## Files
+- `policy_config.json` — Editable engine settings, OCR threshold, and INR spend caps.
+- `auditor.py` — Rule engine and sample receipt dataset matching the FinSight UI prototype.
+
+## Run Locally
+```bash
+python3 auditor.py
