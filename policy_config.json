@@ -1,0 +1,11 @@
+{
+  "engine": "FinSight-OCR-v2",
+  "min_confidence": 0.85,
+  "flag_blur_dates": true,
+  "caps_inr": {
+    "local_travel": 1000.0,
+    "team_meals": 650.0,
+    "hotel_tier1": 4000.0
+  },
+  "auto_approve": true
+}
