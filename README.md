@@ -14,3 +14,22 @@ A lightweight Python simulation of the **FinSight** expense auditing workflow de
 ## Run Locally
 ```bash
 python3 auditor.py
+
+
+## UI Screens (Figma Prototype)
+
+### 01. Upload Receipt
+![Upload Receipt](assets/01-upload.png)
+
+### 02. AI Audit (Pass)
+![AI Audit Pass](assets/02-audit-pass.png)
+
+### 03. Policy Flag (Human Review)
+![Policy Flag](assets/03-policy-flag.png)
+
+### 04. Team Audit Queue
+![Team Audit Queue](assets/04-audit-queue.png)
+
+### 05. Policy & AI Settings
+![Policy Settings](assets/05-settings.png)
+
